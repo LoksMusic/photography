@@ -1,0 +1,94 @@
+@property --x{syntax:"<percentage>";inherits:true;initial-value:50%}
+@property --r{syntax:"<length>";inherits:true;initial-value:0px}
+:root{--ink:#140A0B;--cream:#F1E8D6;--sun:#FDE61C;--pad:clamp(14px,2vw,32px);
+  --text:"Bai Jamjuree",system-ui,sans-serif;--display:"Kaisei Tokumin","Hiragino Mincho ProN",serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper,var(--cream));color:var(--ink);font:500 16px/1.4 var(--text)}
+a{color:inherit}
+img,canvas,svg{display:block}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;z-index:9;background:var(--sun);padding:10px 16px}
+.skip:focus{left:8px;top:8px}
+
+/* Header: every category, always one tap away */
+.top{display:flex;align-items:center;gap:clamp(16px,3vw,48px);background:var(--ink);color:var(--cream);padding-left:var(--pad)}
+.top .name{font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+.top nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding-right:calc(var(--pad) - 10px)}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{padding:12px 10px;text-decoration:none;white-space:nowrap;font-size:15px}
+.top nav a:hover,.top .name:hover{color:var(--sun)}
+.top nav a[aria-current]{color:var(--ink);background:var(--paper)}
+.top a:focus-visible{outline-color:var(--sun);outline-offset:-3px}
+
+/* Type pulled to the width of its band, like the 希望 poster */
+.stretch{display:block;font:800 clamp(34px,8vw,110px)/1 var(--display);text-transform:uppercase;color:var(--ink);white-space:nowrap}
+.stretch svg{width:100%;height:100%;overflow:visible}
+.stretch text{font:800 200px var(--display);fill:currentColor}
+
+.tone{position:absolute;inset:0;width:100%;height:100%}
+
+/* Opening poster */
+.hero{--R:min(26svh,27vw);--type:min(21svh,19vw);position:relative;height:calc(100svh - 110px);min-height:480px;overflow:hidden;background:radial-gradient(circle,var(--sun) var(--R),transparent 0),linear-gradient(#F0522B 16.67%,#F1E8D6 0 33.33%,#6BE3ED 0 66.67%,#F1E8D6 0 83.33%,#F0522B 0)}
+.hero h1 .stretch{position:absolute;left:var(--pad);right:var(--pad);height:var(--type)}
+.hero h1 .stretch:first-child{top:var(--pad)}
+.hero h1 .stretch:last-child{bottom:var(--pad)}
+.herd{position:absolute;left:50%;top:50%;width:calc(var(--R)*2);height:calc(var(--R)*2);margin:calc(var(--R)*-1);animation:walk 120s linear infinite}
+
+.herd i{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(calc(var(--i)*30deg)) translateY(calc(var(--R)*-1.012))}
+.herd i::before{content:"";position:absolute;width:calc(var(--R)*.56);aspect-ratio:184/118;left:calc(var(--R)*-.28);bottom:0;
+  background:url(elephant.webp) center/100% 100%;transform-origin:50% 100%;animation:sway 1.7s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.43s)}
+@keyframes walk{to{transform:rotate(-360deg)}}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+
+/* Category bands: thicker band, more photos */
+.band{--h:calc(clamp(112px,13vw,200px) + var(--n)*clamp(3px,.6vw,9px));--x:var(--rest);--r:calc(var(--h)*.37);--y:41%;
+  position:relative;display:block;height:var(--h);overflow:hidden;background:var(--paper);color:var(--ink);text-decoration:none;
+  transition:--r .45s cubic-bezier(.2,.8,.2,1),--x .35s cubic-bezier(.2,.8,.2,1)}
+.lens{position:absolute;left:var(--x);top:var(--y);width:calc(var(--r)*2);height:calc(var(--r)*2);max-width:none;transform:translate(-50%,-50%);object-fit:cover;border-radius:50%}
+.band .stretch{position:absolute;left:var(--pad);right:var(--pad);bottom:9%;height:44%}
+.count{position:absolute;left:var(--pad);top:0;background:var(--ink);color:var(--cream);padding:3px 10px;font-size:15px}
+a.band:focus-visible{outline:5px solid var(--ink);outline-offset:-5px}
+a.band:is(:hover,:focus-visible){--r:calc(var(--h)*.62);--y:50%}
+a.band:is(:hover,:focus-visible) .lens{z-index:1}
+.lead{--h:clamp(190px,32vw,480px)}
+
+/* Photos hang on flat poster colour, uncropped */
+.gallery{display:flex;flex-wrap:wrap;gap:clamp(20px,2.4vw,36px) clamp(12px,1.4vw,22px);padding:clamp(20px,3vw,48px) var(--pad) clamp(40px,6vw,90px)}
+.gallery::after{content:"";flex:1 1 0}
+figure{flex:var(--ar) 1 calc(var(--ar)*var(--row));min-width:0;scroll-margin-top:20px}
+figure.wide{flex:1 1 100%;margin-inline:calc(var(--pad)*-1)}
+figure.wide figcaption{padding-inline:var(--pad)}
+.shot{display:block;overflow:hidden}
+.shot img{width:100%;height:auto;background:var(--dot)}
+figcaption{padding-top:8px;line-height:1.35}
+figcaption span{margin-left:.5em}
+figcaption a{display:block}
+
+.box{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#0b0b0b;color:#eee}
+.box[open]{display:grid;grid-template:minmax(0,1fr) auto/1fr auto;align-items:center}
+.box img{grid-column:1/-1;width:100%;height:100%;object-fit:contain;padding:clamp(0px,1.6vw,24px)}
+.cap{padding:12px var(--pad)}
+.ctl{display:flex}
+.ctl button{font:inherit;color:inherit;background:none;border:0;padding:16px;cursor:pointer}
+.ctl button:hover{background:var(--paper);color:var(--ink)}
+.box :focus-visible{outline-color:var(--sun);outline-offset:-3px}
+
+.foot{display:flex;justify-content:space-between;gap:20px;background:var(--ink);color:var(--cream);padding:22px var(--pad)}
+.foot a:hover{color:var(--sun)}
+
+@media(max-width:700px){
+  .top{display:block;padding-left:0}
+  .top .name{display:block;padding:12px var(--pad) 2px}
+  .top nav{padding-left:calc(var(--pad) - 10px)}
+  .hero{--R:min(20svh,33vw);--type:min(13svh,26vw);height:calc(84svh - 80px);min-height:440px}
+  figure{flex:1 1 100%}
+  .gallery::after{display:none}
+  .box[open]{grid-template:minmax(0,1fr) auto auto/1fr}
+  .ctl{justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .herd,.herd i::before{animation:none}
+  .band{transition:none}
+}
