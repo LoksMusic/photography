@@ -98,11 +98,15 @@ def page(title, desc, body, root, cls, here=None, style=""):
 </head>
 <body class="{cls}" style="{style}">
 <a class="skip" href="#main">Skip to photos</a>
-<header class="top"><a class="name" href="{root or './'}">{e(C["name"])}</a><nav aria-label="Categories">{nav}</nav></header>
+<header class="top"><a class="name" href="{root or './'}">{e(C["name"])}</a><nav aria-label="Categories">{nav}<a href="#contact">Contact</a></nav></header>
 <main id="main">
 {body}
 </main>
-<footer class="foot"><p>© {e(C["name"])}</p><a href="#main">Back to top</a></footer>
+<footer class="foot" id="contact">
+<h2>Contact</h2>
+<p class="reach"><a href="https://www.instagram.com/{e(C["instagram"])}/">Instagram @{e(C["instagram"])}</a><a href="mailto:{e(C["email"])}">{e(C["email"])}</a></p>
+<p class="end"><span>© {e(C["name"])}</span><a href="#main">Back to top</a></p>
+</footer>
 </body>
 </html>
 """

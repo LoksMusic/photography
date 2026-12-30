@@ -74,7 +74,12 @@ figcaption a{display:block}
 .ctl button:hover{background:var(--paper);color:var(--ink)}
 .box :focus-visible{outline-color:var(--sun);outline-offset:-3px}
 
-.foot{display:flex;justify-content:space-between;gap:20px;background:var(--ink);color:var(--cream);padding:22px var(--pad)}
+.foot{background:var(--ink);color:var(--cream);padding:clamp(28px,4vw,56px) var(--pad) 18px}
+.foot h2{font:700 16px/1.4 var(--text)}
+.reach{display:flex;flex-wrap:wrap;gap:4px clamp(24px,4vw,64px);font-weight:700;font-size:clamp(20px,2.6vw,34px)}
+.reach a{padding:6px 0;text-decoration-thickness:2px;text-underline-offset:.2em}
+.end{display:flex;justify-content:space-between;gap:20px;margin-top:clamp(28px,4vw,56px)}
+.foot a:focus-visible{outline-color:var(--sun)}
 .foot a:hover{color:var(--sun)}
 
 @media(max-width:700px){
