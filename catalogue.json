@@ -4,7 +4,7 @@
   "email": "lauchiesdc@gmail.com",
   "url": "https://loksmusic.github.io/photography",
   "hero": {
-    "photo": "travel/boat-at-phra-pinklao",
+    "photo": "BKK+(26+of+81).webp",
     "focus": [0.5, 0.8]
   },
   "categories": [
@@ -14,55 +14,59 @@
       "row": 30,
       "paper": "#00CCFF",
       "dot": "#0092D6",
-      "cover": "waiting",
+      "cover": "DSC05291.webp",
       "focus": [0.17, 0.42],
       "disc": 0.3,
       "photos": [
-        {"src": "DSC05291.webp", "title": "Waiting", "place": "", "alt": "Black and white photo of a bearded man sitting on a long bench with a suitcase"},
-        {"src": "DSC05323.webp", "title": "Three top hats", "place": "", "alt": "Three carriage drivers in top hats and red waistcoats sitting side by side"},
-        {"src": "DSC05271.webp", "title": "Portrait artist", "place": "", "alt": "A street artist in a cap and mask drawing at an easel surrounded by pencil portraits"},
-        {"src": "DSC05477.webp", "title": "Behind the mask", "place": "", "alt": "A person in a Guy Fawkes mask holding a glowing screen at dusk"},
-        {"src": "DSC05406.webp", "title": "Looking up", "place": "", "alt": "A man in a grey beanie and glasses looking up and to the side on a city street"},
-        {"src": "Nezu+Yukata-2.webp", "title": "Three at Nezu", "place": "Nezu, Tokyo", "alt": "Three women in floral kimono standing beneath red torii gates with yellow leaves underfoot"},
-        {"src": "Export+13+Jan+(82+of+122).webp", "title": "Torii walker", "place": "Fushimi Inari, Kyoto", "alt": "A man in dark traditional dress walking away through a tunnel of vermilion torii gates"},
-        {"src": "BKKFIX+(17+of+35).webp", "title": "Floating market vendor", "place": "Thailand", "alt": "A vendor in a wide straw hat paddling a wooden boat loaded with produce"},
-        {"src": "Nakamise+Dori+Shop+Owner.webp", "title": "Nakamise shop owner", "place": "Nakamise-dori, Tokyo", "alt": "A person in a dark coat facing a painted, closed shop shutter"},
-        {"src": "IMG_7615 2.JPG", "title": "Overalls", "place": "", "alt": "A man in a pale fleece and black beanie standing beneath rows of hanging overalls, lit by flash"},
-        {"src": "DSC05296.webp", "title": "Park bench", "place": "", "alt": "A toddler standing on grass behind the end of a park bench"},
-        {"src": "DSC05607.webp", "title": "Feeding the pigeons", "place": "", "alt": "A small child holding a bag of seed among pigeons on a paved square"}
+        {"src": "DSC05291.webp", "alt": "Black and white photo of a bearded man sitting on a long bench with a suitcase"},
+        {"src": "DSC05323.webp", "alt": "Three carriage drivers in top hats and red waistcoats sitting side by side"},
+        {"src": "Nezu+Yukata-2.webp", "alt": "Three women in floral kimono standing beneath red torii gates with yellow leaves underfoot"},
+        {"src": "Export+13+Jan+(82+of+122).webp", "alt": "A man in dark traditional dress walking away through a tunnel of vermilion torii gates"},
+        {"src": "Nakamise+Dori+Shop+Owner.webp", "alt": "A person in a dark coat facing a painted, closed shop shutter"},
+        {"src": "DSC05271.webp", "alt": "A street artist in a cap and mask drawing at an easel surrounded by pencil portraits"},
+        {"src": "DSC05477.webp", "alt": "A person in a Guy Fawkes mask holding a glowing screen at dusk"},
+        {"src": "DSC05406.webp", "alt": "A man in a grey beanie and glasses looking up and to the side on a city street"},
+        {"src": "BKKFIX+(17+of+35).webp", "alt": "A vendor in a wide straw hat paddling a wooden boat loaded with produce"},
+        {"src": "KOREA1+(215+of+242).webp", "alt": "A street food cook in a pompom beanie and mask working over a hot plate"},
+        {"src": "BKK+(70+of+81).webp", "alt": "A person paddling a small metal boat past moored market boats"},
+        {"src": "POWER+(25+of+29).webp", "alt": "Black and white photo of a speaker with a microphone raising a fist"},
+        {"src": "POWER+(29+of+29).webp", "alt": "Black and white portrait of a speaker in a leather jacket holding a microphone"},
+        {"src": "KOREA1+(51+of+242).webp", "alt": "Black and white photo of guards in traditional uniform carrying flags and a large drum"},
+        {"src": "Screen+Shot+2023-07-20+at+11.41.51+pm.webp", "alt": "Black and white photo of a man standing waist deep in a canal beside a balustrade"},
+        {"src": "POWER+(9+of+29).webp", "alt": "An older person in a blue cap and green rain poncho smiling in a crowd"},
+        {"src": "IMG_7615 2.JPG", "alt": "A man in a pale fleece and black beanie standing beneath rows of hanging overalls, lit by flash"},
+        {"src": "DSC05296.webp", "alt": "A toddler standing on grass behind the end of a park bench"},
+        {"src": "DSC05607.webp", "alt": "A small child holding a bag of seed among pigeons on a paved square"}
       ]
     },
     {
       "slug": "travel",
       "title": "Travel",
-      "row": 40,
+      "row": 30,
       "paper": "#F0522B",
       "dot": "#C22F1C",
-      "cover": "buddha-in-the-roots",
+      "cover": "BKK2+(15+of+41).webp",
       "focus": [0.47, 0.42],
       "disc": 0.52,
       "photos": [
-        {"src": "BKK+(26+of+81).webp", "title": "Boat at Phra Pinklao", "place": "Bangkok", "alt": "A green and orange river boat passing under a bridge with a blue Phra Pinklao Bridge sign"},
-        {"src": "BKK+(74+of+81).webp", "title": "Khlong spray", "place": "Thailand", "alt": "A boat throwing up spray on a canal lined with power poles under a dark sky"},
-        {"src": "BKK+(77+of+81).webp", "title": "Train through the market", "place": "Maeklong", "alt": "A red and yellow train pulling through the Maeklong market with awnings folded back"},
-        {"src": "BKK+(70+of+81).webp", "title": "Between the boats", "place": "Thailand", "alt": "A person paddling a small metal boat past moored market boats"},
-        {"src": "Screen+Shot+2023-07-20+at+11.41.51+pm.webp", "title": "Man in the canal", "place": "Thailand", "alt": "Black and white photo of a man standing waist deep in a canal beside a balustrade"},
-        {"src": "IMG_7635 2.JPG", "title": "Stone torii", "place": "Japan", "alt": "A mossy stone torii gate in front of a small shrine lined with red miniature gates"},
-        {"src": "#7+A4.webp", "title": "Pagoda in haze", "place": "Seoul", "alt": "A tiered pagoda rising out of pale golden haze with the city faint behind it"},
-        {"src": "BKK2+(15+of+41).webp", "title": "Buddha in the roots", "place": "Ayutthaya", "alt": "A stone Buddha head held in the roots of a tree, in dappled light"},
-        {"src": "BKK+(73+of+81).webp", "title": "Market water", "place": "Thailand", "alt": "Canal houses and market boats under awnings with bright reflections on the water"},
-        {"src": "BKK+(32+of+81).webp", "title": "From the bow", "place": "Thailand", "alt": "View along the side of a wooden boat entering a canal shaded by trees"},
-        {"src": "Export+13+Jan+(33+of+122).webp", "title": "Lanterns and tower", "place": "Ueno, Tokyo", "alt": "A temple with a green roof and rows of lanterns in front of a dark high-rise"},
-        {"src": "Export+13+Jan+(95+of+122).webp", "title": "Up to the shrine", "place": "Kyoto", "alt": "Two people climbing stone steps towards an orange torii gate among trees"},
-        {"src": "lotion+(11+of+76).webp", "title": "St Peter’s dome", "place": "Vatican City", "alt": "The dome of St Peter’s Basilica above dark trees in evening light"},
-        {"src": "KOREA1+(51+of+242).webp", "title": "Changing of the guard", "place": "Seoul", "alt": "Black and white photo of guards in traditional uniform carrying flags and a large drum"},
-        {"src": "SL2+(5+of+10).webp", "title": "One boat", "place": "Sri Lanka", "alt": "A lone fishing boat on a wide, flat, turquoise sea"},
-        {"src": "lotion+(65+of+76).webp", "title": "The Acropolis", "place": "Athens", "alt": "The Acropolis on its rock above dark trees under a deep blue sky"},
-        {"src": "lotion+(64+of+76).webp", "title": "Temple in the trees", "place": "Athens", "alt": "A Greek temple among trees with the white city spreading to the mountains"},
-        {"src": "lotion+(36+of+76).webp", "title": "City below the rock", "place": "", "alt": "A temple tower and a colourful city seen from a high rock, crossed by a rope"},
-        {"src": "lotion+(63+of+76).webp", "title": "Parthenon corner", "place": "Athens", "alt": "The corner of the Parthenon seen from below against a cloudy blue sky"},
-        {"src": "IMG_7616 2.jpg", "title": "Steam valley", "place": "Jigokudani, Nagano", "alt": "Steam rising beside a river and wooden inn in a misty mountain valley"},
-        {"src": "Export+13+Jan+(62+of+122).webp", "title": "Castle through the pines", "place": "Osaka", "alt": "Osaka Castle with green roofs framed by dark trees under a teal sky"}
+        {"src": "BKK+(26+of+81).webp", "alt": "A green and orange river boat passing under a bridge with a blue Phra Pinklao Bridge sign"},
+        {"src": "BKK+(74+of+81).webp", "alt": "A boat throwing up spray on a canal lined with power poles under a dark sky"},
+        {"src": "BKK+(77+of+81).webp", "alt": "A red and yellow train pulling through the Maeklong market with awnings folded back"},
+        {"src": "BKK2+(15+of+41).webp", "alt": "A stone Buddha head held in the roots of a tree, in dappled light"},
+        {"src": "IMG_7635 2.JPG", "alt": "A mossy stone torii gate in front of a small shrine lined with red miniature gates"},
+        {"src": "BKK+(73+of+81).webp", "alt": "Canal houses and market boats under awnings with bright reflections on the water"},
+        {"src": "BKK+(32+of+81).webp", "alt": "View along the side of a wooden boat entering a canal shaded by trees"},
+        {"src": "Export+13+Jan+(33+of+122).webp", "alt": "A temple with a green roof and rows of lanterns in front of a dark high-rise"},
+        {"src": "lotion+(11+of+76).webp", "alt": "The dome of St Peter’s Basilica above dark trees in evening light"},
+        {"src": "Export+13+Jan+(95+of+122).webp", "alt": "Two people climbing stone steps towards an orange torii gate among trees"},
+        {"src": "#7+A4.webp", "alt": "A tiered pagoda rising out of pale golden haze with the city faint behind it"},
+        {"src": "SL2+(5+of+10).webp", "alt": "A lone fishing boat on a wide, flat, turquoise sea"},
+        {"src": "lotion+(65+of+76).webp", "alt": "The Acropolis on its rock above dark trees under a deep blue sky"},
+        {"src": "lotion+(64+of+76).webp", "alt": "A Greek temple among trees with the white city spreading to the mountains"},
+        {"src": "lotion+(63+of+76).webp", "alt": "The corner of the Parthenon seen from below against a cloudy blue sky"},
+        {"src": "lotion+(36+of+76).webp", "alt": "A temple tower and a colourful city seen from a high rock, crossed by a rope"},
+        {"src": "IMG_7616 2.jpg", "alt": "Steam rising beside a river and wooden inn in a misty mountain valley"},
+        {"src": "Export+13+Jan+(62+of+122).webp", "alt": "Osaka Castle with green roofs framed by dark trees under a teal sky"}
       ]
     },
     {
@@ -71,18 +75,18 @@
       "row": 30,
       "paper": "#F1E8D6",
       "dot": "#EE8A4A",
-      "cover": "laneway-riders",
+      "cover": "DSC05488.webp",
       "focus": [0.5, 0.62],
       "disc": 0.63,
       "photos": [
-        {"src": "IMG_7617 2.JPG", "title": "Green taxi, late dinner", "place": "Japan", "alt": "A green taxi passing a busy street-side restaurant behind clear plastic curtains at night"},
-        {"src": "IMG_7967 2.JPG", "title": "Bar lanterns", "place": "", "alt": "A crowded wooden bar with coloured hanging lanterns and a blurred man in profile"},
-        {"src": "DSC05488.webp", "title": "Laneway riders", "place": "", "alt": "Two motorcyclists with bright headlights stopped side by side in a narrow city lane"},
-        {"src": "BKK+(54+of+81).webp", "title": "Headlight in the green", "place": "Bangkok", "alt": "A masked rider on a motorbike coming down a leafy lane with the headlight on"},
-        {"src": "KOREA1+(215+of+242).webp", "title": "Hot plate", "place": "Korea", "alt": "A street food cook in a pompom beanie and mask working over a hot plate"},
-        {"src": "BKK+(52+of+81).webp", "title": "Cart, off duty", "place": "Bangkok", "alt": "A closed street food cart parked in a narrow lane beside a row of scooters"},
-        {"src": "IMG_7984 2.JPG", "title": "Last light on the corner", "place": "Japan", "alt": "A small restaurant glowing yellow on a dark, wet street corner"},
-        {"src": "IMG_7639 2.JPG", "title": "Photo prints", "place": "Japan", "alt": "A red photo printing machine beside a doorway hung with clear plastic curtains"}
+        {"src": "IMG_7617 2.JPG", "alt": "A green taxi passing a busy street-side restaurant behind clear plastic curtains at night"},
+        {"src": "IMG_7967 2.JPG", "alt": "A crowded wooden bar with coloured hanging lanterns and a blurred man in profile"},
+        {"src": "DSC05488.webp", "alt": "Two motorcyclists with bright headlights stopped side by side in a narrow city lane"},
+        {"src": "BKK+(54+of+81).webp", "alt": "A masked rider on a motorbike coming down a leafy lane with the headlight on"},
+        {"src": "BKK+(52+of+81).webp", "alt": "A closed street food cart parked in a narrow lane beside a row of scooters"},
+        {"src": "POWER+(16+of+29).webp", "alt": "Black and white panorama of a dense protest crowd holding Black Lives Matter signs"},
+        {"src": "IMG_7984 2.JPG", "alt": "A small restaurant glowing yellow on a dark, wet street corner"},
+        {"src": "IMG_7639 2.JPG", "alt": "A red photo printing machine beside a doorway hung with clear plastic curtains"}
       ]
     },
     {
@@ -91,12 +95,12 @@
       "row": 30,
       "paper": "#F2A3CB",
       "dot": "#C964A8",
-      "cover": "rain-on-silver",
+      "cover": "Vehicle-89.webp",
       "focus": [0.5, 0.5],
       "disc": 0.38,
       "photos": [
-        {"src": "Vehicle-89.webp", "title": "Rain on silver", "place": "", "alt": "A silver Porsche hypercar covered in raindrops, parked by stone steps"},
-        {"src": "Vehicle-81.webp", "title": "Black coupe", "place": "", "alt": "A black McLaren parked on a city street, seen from behind"}
+        {"src": "Vehicle-89.webp", "alt": "A silver Porsche hypercar covered in raindrops, parked by stone steps"},
+        {"src": "Vehicle-81.webp", "alt": "A black McLaren parked on a city street, seen from behind"}
       ]
     },
     {
@@ -105,33 +109,17 @@
       "row": 30,
       "paper": "#2BE08B",
       "dot": "#0FA96B",
-      "cover": "elephant-bathing",
+      "cover": "SL+(10+of+47).webp",
       "focus": [0.5, 0.45],
       "disc": 0.62,
       "photos": [
-        {"src": "SL+(10+of+47).webp", "title": "Elephant bathing", "place": "Sri Lanka", "alt": "A tusked elephant lying on its side in brown-green water"},
-        {"src": "IMG_7605 2.JPG", "title": "Hot spring bather", "place": "Jigokudani, Nagano", "alt": "A snow monkey sitting chest deep in a hot spring with ripples around it"},
-        {"src": "IMG_7620 2.JPG", "title": "Two on the rocks", "place": "Jigokudani, Nagano", "alt": "Two snow monkeys on rocks beside a steaming pool"},
-        {"src": "SL+(35+of+47).webp", "title": "Sharing breakfast", "place": "Sri Lanka", "alt": "A macaque and its young sitting on a rock eating a piece of bread"},
-        {"src": "IMG_7631 2.jpg", "title": "Snow monkey, side on", "place": "Jigokudani, Nagano", "alt": "A snow monkey sitting on a rock in profile beside a dark pool"},
-        {"src": "IMG_7979 2.JPG", "title": "Nara deer", "place": "Nara", "alt": "A young deer standing on grass and looking at the camera, with bare trees behind"},
-        {"src": "DSC05635.webp", "title": "Mother and young", "place": "", "alt": "A macaque sitting on hexagonal paving holding its baby"}
-      ]
-    },
-    {
-      "slug": "protest",
-      "title": "Protest",
-      "row": 30,
-      "paper": "#FDE61C",
-      "dot": "#D9A900",
-      "cover": "raised-fist",
-      "focus": [0.45, 0.28],
-      "disc": 0.68,
-      "photos": [
-        {"src": "POWER+(16+of+29).webp", "title": "The crowd", "place": "Black Lives Matter rally", "alt": "Black and white panorama of a dense protest crowd holding Black Lives Matter signs"},
-        {"src": "POWER+(25+of+29).webp", "title": "Raised fist", "place": "", "alt": "Black and white photo of a speaker with a microphone raising a fist"},
-        {"src": "POWER+(29+of+29).webp", "title": "On the mic", "place": "", "alt": "Black and white portrait of a speaker in a leather jacket holding a microphone"},
-        {"src": "POWER+(9+of+29).webp", "title": "Green poncho", "place": "", "alt": "An older person in a blue cap and green rain poncho smiling in a crowd"}
+        {"src": "SL+(10+of+47).webp", "alt": "A tusked elephant lying on its side in brown-green water"},
+        {"src": "IMG_7605 2.JPG", "alt": "A snow monkey sitting chest deep in a hot spring with ripples around it"},
+        {"src": "IMG_7620 2.JPG", "alt": "Two snow monkeys on rocks beside a steaming pool"},
+        {"src": "SL+(35+of+47).webp", "alt": "A macaque and its young sitting on a rock eating a piece of bread"},
+        {"src": "IMG_7631 2.jpg", "alt": "A snow monkey sitting on a rock in profile beside a dark pool"},
+        {"src": "IMG_7979 2.JPG", "alt": "A young deer standing on grass and looking at the camera, with bare trees behind"},
+        {"src": "DSC05635.webp", "alt": "A macaque sitting on hexagonal paving holding its baby"}
       ]
     },
     {
@@ -139,14 +127,15 @@
       "title": "Graphic Design",
       "paper": "#F1E8D6",
       "dot": "#F0522B",
-      "cover": "elephant-sun",
+      "cover": "elephant-sun.png",
       "focus": [0.5, 0.5],
       "disc": 0.5,
       "photos": [
-        {"src": "khlong-flag.jpg", "title": "Khlong flag", "place": "", "alt": "Halftone poster in the bands of the Thai flag with a yellow sun ringed by orange elephants over a canal scene", "from": "travel/khlong-spray"},
-        {"src": "kibo.jpg", "title": "希望", "slug": "kibo", "place": "Kibō, hope", "alt": "Poster of a man in a torii gate tunnel, teal inside a central circle, with the stretched characters for hope above and below", "from": "portraits/torii-walker"},
-        {"src": "elephant-sun.png", "title": "Elephant sun", "place": "", "alt": "Twelve orange elephants walking around a yellow sun on flat cyan"}
-      ]
+        {"src": "khlong-flag.jpg", "alt": "Halftone poster in the bands of the Thai flag with a yellow sun ringed by orange elephants over a canal scene"},
+        {"src": "kibo.jpg", "alt": "Poster of a man in a torii gate tunnel, teal inside a central circle, with the stretched characters for hope above and below"},
+        {"src": "elephant-sun.png", "alt": "Twelve orange elephants walking around a yellow sun on flat cyan"}
+      ],
+      "row": 35
     }
   ]
 }

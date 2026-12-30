@@ -127,8 +127,7 @@ if (box) {
     const f = figs[at], im = f.querySelector("img");
     pic.src = f.querySelector(".shot").href;
     pic.alt = im.alt;
-    const place = f.querySelector("figcaption span");
-    cap.textContent = [f.querySelector("b").textContent, place && place.textContent].filter(Boolean).join(", ") + ` (${at + 1} of ${figs.length})`;
+    cap.textContent = `${at + 1} of ${figs.length}`;
     new Image().src = figs[(at + 1) % figs.length].querySelector(".shot").href;
   };
   figs.forEach((f, i) => f.querySelector(".shot").addEventListener("click", e => {

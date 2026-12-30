@@ -4,7 +4,7 @@
   python3 build.py               build the site
   python3 build.py --new FOLDER  list photos in FOLDER that are not in the catalogue yet
 """
-import html, json, re, shutil, sys, unicodedata
+import hashlib, html, json, shutil, sys
 from pathlib import Path
 from PIL import Image, ImageOps
 
@@ -18,9 +18,9 @@ MAX, THUMB = 2400, 640
 e = html.escape
 
 
-def slugify(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+def photo_id(src):
+    """Neutral, stable file name, so nothing about a photo is spelled out in its address."""
+    return hashlib.sha1(src.encode()).hexdigest()[:8]
 
 
 def strip_webp(data):
@@ -39,14 +39,15 @@ def strip_webp(data):
 
 
 def find(src):
+    """Look for an original by file name, in any subfolder of the source folders."""
     for d in SOURCES:
-        p = (ROOT / d / src)
-        if p.exists():
-            return p
+        for p in (ROOT / d).rglob("*"):
+            if p.name == src:
+                return p
 
 
 def prepare(cat, p):
-    p["slug"] = p.get("slug") or slugify(p["title"])
+    p["slug"] = photo_id(p["src"])
     d = OUT / "photos" / cat["slug"]
     d.mkdir(parents=True, exist_ok=True)
     full, small = d / f"{p['slug']}.webp", d / f"{p['slug']}-s.webp"
@@ -75,6 +76,16 @@ def prepare(cat, p):
         t.save(small, quality=80, method=6, icc_profile=icc, exif=b"")
     p["sw"] = Image.open(small).width
     p["ref"] = f"{cat['slug']}/{p['slug']}"
+
+
+def fill(c):
+    """1 when the last gallery row is too short to stretch across the page."""
+    room, used = 100 - 2 * 2.2, 0
+    for p in c["photos"]:
+        r = p["w"] / p["h"]
+        w = 100 if r > 2.2 else r * c["row"]
+        used = w if not used or used + 1.5 + w > room else used + 1.5 + w
+    return int(used < room * 0.6)
 
 
 def page(title, desc, body, root, cls, here=None, style=""):
@@ -129,7 +140,7 @@ def halftone(url, focus, **extra):
 
 
 def band(c, root, tag="h2"):
-    cover = next(p for p in c["photos"] if p["slug"] == c["cover"])
+    cover = next(p for p in c["photos"] if p["src"] == c["cover"])
     url = f"{root}photos/{cover['ref']}-s.webp"
     n = len(c["photos"])
     noun = "piece" if c["slug"] == "graphic-design" else "photo"
@@ -149,7 +160,8 @@ def build():
             prepare(c, p)
         slugs = [p["slug"] for p in c["photos"]]
         if len(set(slugs)) != len(slugs):
-            sys.exit(f"Two photos in {c['slug']} share a title")
+            sys.exit(f"Two photos in {c['slug']} share a file name")
+    hero_ref = next(p["ref"] for c in C["categories"] for p in c["photos"] if p["src"] == C["hero"]["photo"])
     refs = {p["ref"]: p for c in C["categories"] for p in c["photos"]}
 
     # Remove pictures and pages that left the catalogue
@@ -171,7 +183,7 @@ def build():
     h = C["hero"]
     herd = "".join(f'<i style="--i:{i}"></i>' for i in range(12))
     hero = f"""<section class="hero" aria-label="{e(C["name"])}, photography">
-{halftone(f"photos/{h['photo']}-s.webp", h["focus"], hero=1, **levels(h["photo"]))}
+{halftone(f"photos/{hero_ref}-s.webp", h["focus"], hero=1, **levels(hero_ref))}
 <div class="herd" aria-hidden="true">{herd}</div>
 <h1 aria-label="{e(C["name"])}"><span class="stretch" data-text="{e(first)}">{e(first)}</span><span class="stretch" data-text="{e(last)}">{e(last)}</span></h1>
 </section>
@@ -186,14 +198,8 @@ def build():
         for k, p in enumerate(c["photos"]):
             r = p["w"] / p["h"]
             u = f"../photos/{p['ref']}"
-            src = ""
-            if p.get("from"):
-                q = refs[p["from"]]
-                src = f' <a href="../{p["from"].split("/")[0]}/#{q["slug"]}">Made from “{e(q["title"])}”</a>'
-            place = f' <span>{e(p["place"])}</span>' if p["place"] else ""
-            figs.append(f"""<figure id="{p['slug']}" style="--ar:{r:.4f}"{' class="wide"' if r > 2.2 else ""}>
-<a class="shot" href="{u}.webp"><img src="{u}-s.webp" srcset="{u}-s.webp {p['sw']}w, {u}.webp {p['w']}w" sizes="{'100vw' if r > 2.2 else f'(max-width:700px) 100vw, {round(r*48)}vw'}" width="{p['w']}" height="{p['h']}" alt="{e(p['alt'])}"{'' if k < 3 else ' loading="lazy"'}></a>
-<figcaption><b>{e(p["title"])}</b>{place}{src}</figcaption></figure>""")
+            figs.append(f"""<figure style="--ar:{r:.4f}"{' class="wide"' if r > 2.2 else ""}>
+<a class="shot" href="{u}.webp"><img src="{u}-s.webp" srcset="{u}-s.webp {p['sw']}w, {u}.webp {p['w']}w" sizes="{'100vw' if r > 2.2 else f'(max-width:700px) 100vw, {round(r*c['row']*1.2)}vw'}" width="{p['w']}" height="{p['h']}" alt="{e(p['alt'])}"{'' if k < 3 else ' loading="lazy"'}></a></figure>""")
         body = band(c, "../", "h1") + '\n<div class="gallery">' + "\n".join(figs) + "</div>\n" \
             + '<div class="bands next">' + band(cats[(i + 1) % len(cats)], "../") + "</div>" \
             + """
@@ -202,14 +208,14 @@ def build():
         d = OUT / c["slug"]
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(page(f"{c['title']} — {C['name']}", f"{c['title']}: {desc}", body, "../", "cat", c,
-                                           f"--paper:{c['paper']};--dot:{c['dot']};--row:{c.get('row',40)}vw"))
+                                           f"--paper:{c['paper']};--dot:{c['dot']};--row:{c['row']}vw;--fill:{fill(c)}"))
     print(f"Built {len(cats)} categories, {len(refs)} pictures → {OUT}")
 
 
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "--new":
         known = {p["src"] for c in C["categories"] for p in c["photos"]}
-        for f in sorted(Path(sys.argv[2]).iterdir()):
+        for f in sorted(Path(sys.argv[2]).rglob("*")):
             if f.suffix.lower() in (".webp", ".jpg", ".jpeg", ".png", ".tif", ".tiff") and f.name not in known:
                 print(f.name)
     else:
